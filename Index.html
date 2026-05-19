@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Up and AI Professional Services</title>
+  <style>
+    body {
+      font-family: 'Times New Roman', serif;
+      margin: 0;
+      background-color: #ffffff;
+      color: #1E1E1E;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      text-align: center;
+      padding: 30px 0;
+      border-bottom: 1px solid #e0e0e0;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    header h1 {
+      font-size: 44px; /* Bigger font size */
+      font-weight: bold;
+      color: #1E90FF;
+      margin-bottom: 20px;
+      letter-spacing: 2px;
+    }
+
+    header img {
+      height: 240px; /* doubled logo height */
+      transition: transform 0.4s ease;
+    }
+
+    header img:hover {
+      transform: scale(1.05);
+    }
+
+    .hero {
+      text-align: center;
+      padding: 50px 20px;
+      font-size: 20px;
+      font-weight: 700;
+      color: #1E1E1E;
+      background: linear-gradient(270deg, #3CB37115, #1E90FF15, #3CB37115);
+      background-size: 600% 600%;
+      animation: gradientShift 12s ease infinite, slideUp 1.5s ease;
+      border-left: 5px solid #1E90FF;
+      border-right: 5px solid #3CB371;
+    }
+
+    .hero strong {
+      color: #1E90FF;
+      font-style: italic;
+    }
+
+    .offerings {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 40px 20px;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #e0e0e0;
+      border-radius: 10px;
+      width: 300px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-align: center;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .card h3 {
+      color: #1E90FF;
+      margin-bottom: 10px;
+    }
+
+    .card i {
+      font-size: 40px;
+      color: #3CB371;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid #e0e0e0;
+      color: #1E1E1E;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    footer a {
+      color: #1E90FF;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      header h1 { font-size: 32px; }
+      .hero { font-size: 18px; padding: 30px 15px; }
+      .card { width: 90%; }
+    }
+
+    @media (max-width: 480px) {
+      header img { height: 200px; }
+      header h1 { font-size: 26px; }
+      .hero { font-size: 16px; }
+    }
+  </style>
+  <!-- Font Awesome for icons -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header>
+    <h1>UP and AI Professional Services</h1>
+    <img src="logo.png" alt="Up and AI Logo">
+  </header>
+
+  <section class="hero">
+    Up and AI empowers organization workforce to convert <strong>AI potential into operational excellence</strong>, focusing on learning and development that solve legacy bottlenecks and deliver immediate gains in departmental efficiency.
+  </section>
+
+  <section class="offerings">
+    <div class="card">
+      <i class="fas fa-chalkboard-teacher"></i>
+      <h3>GenAI Workshops</h3>
+      <p>Building an AI-first culture through hands-on, role-based training.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-bullseye"></i>
+      <h3>Impact Pilot Programs</h3>
+      <p>Solving real-world business bottlenecks with custom AI workflows.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-shield-alt"></i>
+      <h3>AI Governance & Efficiency Audit</h3>
+      <p>Ensuring secure, ethical, and ROI-driven AI adoption across the firm.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Contact us at <a href="mailto:Info@upandai.in">Info@upandai.in</a> or call <a href="tel:+918208090314">+91 8208090314</a></p>
+  </footer>
+</body>
+</html>
